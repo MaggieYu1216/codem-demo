@@ -184,6 +184,7 @@ export default function Home() {
           <a href="#capabilities">演示棋盘</a>
           <a href="#workflow">运行轨迹</a>
           <a href="#security">企业安全</a>
+        <a href="#/inventory">库存列表</a>
         </nav>
         <div className="header-actions">
           <span className="live-status"><i /><b>系统离线</b></span>{/* BUG-09: 绿灯配离线文案 */}
