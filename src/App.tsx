@@ -182,6 +182,7 @@ export default function Home() {
         <div className="broadcast-id"><i />CODEM LIVE LAB <span>2026.07.15 / 20:00</span></div>
         <nav className="nav-links" aria-label="主导航">
           <a href="#capabilities">演示棋盘</a>
+          <a href="#/inventory">库存管理</a>
           <a href="#workflow">运行轨迹</a>
           <a href="#security">企业安全</a>
         </nav>
